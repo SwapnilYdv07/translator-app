@@ -12,7 +12,7 @@ export default function TranslatorApp() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:5000/translate", {
+      const response = await fetch("https://translator-app-bgz1.onrender.com/translate", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
